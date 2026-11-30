@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hotel Booking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Hotel Booking System</h1>
+        <p>Enter your booking details</p>
+
+        <form class="booking-form" method="POST">
+
+            <label>Customer ID</label>
+            <input type="text" name="c_id" required>
+
+            <label>Customer Name</label>
+            <input type="text" name="c_name" required>
+
+            <label>Hotel Name</label>
+            <input type="text" name="h_name" required>
+
+            <label>Room Price Per Day</label>
+            <input type="number" name="price" min="100" step="100" required>
+
+            <label>Number of Days</label>
+            <input type="number" name="days" min="1" required>
+
+            <button type="submit">Generate Bill</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

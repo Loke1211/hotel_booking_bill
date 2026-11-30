@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+.container,
+.bill-container {
+    background: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #243b67;
+}
+
+h3 {
+    color: #345995;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #345995;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #243b67;
+}
+
+.bill-container p {
+    font-size: 15px;
+    margin: 14px 0;
+}
+
+.bill-container h2 {
+    color: #13834b;
+    text-align: center;
+}
+
+.bill-container a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #345995;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+}

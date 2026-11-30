@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking Bill</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="bill-container">
+
+    <h1>Hotel Booking Bill</h1>
+
+    <h3>Customer Details</h3>
+
+    <p>Customer ID: {{ bill.c_id }}</p>
+    <p>Customer Name: {{ bill.c_name }}</p>
+    <p>Hotel Name: {{ bill.h_name }}</p>
+
+    <hr>
+
+    <h3>Booking Details</h3>
+
+    <p>Room Price Per Day:
+       ₹{{ "%.2f"|format(bill.r_price_perday) }}</p>
+
+    <p>Number of Days: {{ bill.no_days }}</p>
+
+    <hr>
+
+    <p>Total Room Amount:
+       ₹{{ "%.2f"|format(bill.total_room_amt) }}</p>
+
+    <p>Discount Amount:
+       ₹{{ "%.2f"|format(bill.dis) }}</p>
+
+    <p>Amount After Discount:
+       ₹{{ "%.2f"|format(bill.amt_after_dis) }}</p>
+
+    <p>Service Charge (5%):
+       ₹{{ "%.2f"|format(bill.service_charge) }}</p>
+
+    <p>GST (18%):
+       ₹{{ "%.2f"|format(bill.gst_amt) }}</p>
+
+    <hr>
+
+    <h2>Final Bill:
+        ₹{{ "%.2f"|format(bill.final_bill) }}
+    </h2>
+
+    <button onclick="window.print()">Print Bill</button>
+
+    <a href="/">New Booking</a>
+
+</div>
+
+</body>
+</html>
